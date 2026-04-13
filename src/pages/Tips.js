@@ -1,33 +1,14 @@
+import Footer from "../components/Footer";
+import Header from "../components/Header";
+
 export default function Tips() {
   return (
     <>
-    <header className="header">
-      <h1>Web Dev Roadmap</h1>
-      <ul className="flex">
-        <li className="main-list">
-          <a className="main-link" href="www">
-            Basics
-          </a>
-        </li>
-        <li className="main-list">
-          <a className="main-link" href="www">
-            Frameworks
-          </a>
-        </li>
-        <li className="main-list">
-          <a className="main-link" href="www">
-            Tips
-          </a>
-        </li>
-      </ul>
-    </header>
-    <main>
-      Tips
+    <Header />
+    <main className="page-content">
+      Tips Page
     </main>
-    <footer>
-      React Course - Level 1 (session 1)
-      <span>🧡</span>
-    </footer>
+    <Footer />
     </>
   );
 }

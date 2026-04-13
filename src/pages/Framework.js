@@ -1,33 +1,14 @@
+import Footer from "../components/Footer";
+import Header from "../components/Header";
+
 export default function Framework() {
   return (
     <>
-    <header className="header">
-      <h1>Web Dev Roadmap</h1>
-      <ul className="flex">
-        <li className="main-list">
-          <a className="main-link" href="www">
-            Basics
-          </a>
-        </li>
-        <li className="main-list">
-          <a className="main-link" href="www">
-            Frameworks
-          </a>
-        </li>
-        <li className="main-list">
-          <a className="main-link" href="www">
-            Tips
-          </a>
-        </li>
-      </ul>
-    </header>
-    <main>
-      Framework
+    <Header />
+    <main className="page-content">
+      Framework Page
     </main>
-    <footer>
-      React Course - Level 1 (session 1)
-      <span>🧡</span>
-    </footer>
+    <Footer />
     </>
   );
 }
