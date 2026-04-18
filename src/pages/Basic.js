@@ -1,3 +1,4 @@
+import Content from "../components/Content";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 
@@ -5,9 +6,7 @@ export default function Basic() {
   return (
     <>
     <Header />
-    <main className="page-content">
-      Basic Page
-    </main>
+    <Content data="Basic" name="Eman"/>
     <Footer />
     </>
   );
