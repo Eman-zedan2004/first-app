@@ -1,11 +1,10 @@
 import "./Content.css";
 
-export default function Content({data, name}) {
+export default function Content({data}) {
   return (
     <main className="page-content">
       {data} page
-      <br /><br />
-      Developed by: {name}
+      <h1 id="hello" style={{backgroundColor: "blue"}}>Hello</h1>
     </main>
   );
 }

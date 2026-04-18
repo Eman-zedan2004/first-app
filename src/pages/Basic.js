@@ -6,7 +6,7 @@ export default function Basic() {
   return (
     <>
     <Header />
-    <Content data="Basic" name="Eman"/>
+    <Content data="Basic"/>
     <Footer />
     </>
   );

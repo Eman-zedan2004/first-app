@@ -6,7 +6,7 @@ export default function Tips() {
   return (
     <>
     <Header />
-    <Content data="Tips" name="Eman"/>
+    <Content data="Tips"/>
     <Footer />
     </>
   );

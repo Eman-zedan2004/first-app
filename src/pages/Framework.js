@@ -6,7 +6,7 @@ export default function Framework() {
   return (
     <>
     <Header />
-    <Content data="Framework" name="Eman"/>
+    <Content data="Framework"/>
     <Footer />
     </>
   );
